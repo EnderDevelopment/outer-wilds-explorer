@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "outerwilds_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "outerwilds.ship_joystick": {
+      "textures": "textures/items/ship_joystick"
+    },
+    "outerwilds.planet_seed_timber_hearth": {
+      "textures": "textures/items/planet_seed_timber_hearth"
+    },
+    "outerwilds.planet_seed_ember_twin": {
+      "textures": "textures/items/planet_seed_ember_twin"
+    },
+    "outerwilds.planet_seed_brittle_hollow": {
+      "textures": "textures/items/planet_seed_brittle_hollow"
+    },
+    "outerwilds.planet_seed_giants_deep": {
+      "textures": "textures/items/planet_seed_giants_deep"
+    },
+    "outerwilds.planet_seed_quantum_moon": {
+      "textures": "textures/items/planet_seed_quantum_moon"
+    }
+  }
+}

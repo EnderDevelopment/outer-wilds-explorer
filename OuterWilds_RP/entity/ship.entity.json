@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "client_entity": {
+    "description": {
+      "identifier": "outerwilds:ship",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/boat/oak"
+      },
+      "geometry": {
+        "default": "geometry.outerwilds.ship"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
